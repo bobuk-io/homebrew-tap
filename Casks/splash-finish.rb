@@ -1,6 +1,6 @@
 cask "splash-finish" do
-  version "0.4.0"
-  sha256 "71e0b6b9e0669787d8048a377b537878dfdbe051d42c65a0fd58bbd5bab03eef"
+  version "0.4.1"
+  sha256 "87646548048d65443342f951b160930ca4f3d263440a55e8196351aa9118c25d"
 
   url "https://github.com/bobuk-io/splash-finish/releases/download/v#{version}/SplashFinish-#{version}-universal.zip"
   name "Splash Finish"
