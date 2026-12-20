@@ -79,6 +79,9 @@ brew install bobuk-io/tap/spruce
 spruce --version
 ```
 
+If Homebrew asks you to trust the formula, run
+`brew trust --formula bobuk-io/tap/spruce`, then repeat the install command.
+
 Installs the `spruce` binary from the
 [release](https://github.com/bobuk/spruce-vcs/releases) archive for your platform,
 verified with SHA-256, with bash, zsh and fish completions.
@@ -94,6 +97,9 @@ or x86_64.
 brew install bobuk-io/tap/lorebook
 lb --version
 ```
+
+If Homebrew asks you to trust the formula, run
+`brew trust --formula bobuk-io/tap/lorebook`, then repeat the install command.
 
 Installs the `lb` binary from the [release](https://github.com/bobuk/lorebook/releases)
 archive for your platform, verified with SHA-256. Update with
