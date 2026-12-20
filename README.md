@@ -57,12 +57,81 @@ The inbox and preferences remain unless you explicitly add `--zap`; agent
 configuration backups are retained. See the [installation guide](https://bobuk.io/apps/splash-finish/support/)
 for switching from the standalone installer while keeping your inbox.
 
+## lowkey
+
+Requires macOS 14 or later, on Apple Silicon or Intel. Installs the app and the
+`lowkeyctl` command.
+
+```sh
+brew install --cask bobuk-io/tap/lowkey
+open /Applications/lowkey.app
+```
+
+If Homebrew asks you to trust the cask, run
+`brew trust --cask bobuk-io/tap/lowkey`, then repeat the install command.
+
+The cask downloads the signed and notarized universal archive from
+[lowkey releases](https://github.com/bobuk-io/lowkey/releases), verified with SHA-256.
+lowkey has no built-in updater. To update, quit lowkey, run
+`brew upgrade --cask bobuk-io/tap/lowkey`, then reopen it. Settings, saved sites,
+profiles and sign-ins are kept.
+
+If lowkey is already installed manually, use
+`brew install --cask --adopt bobuk-io/tap/lowkey` to adopt an identical copy.
+Homebrew will refuse to adopt a different version. Do not use `--force`.
+
+To uninstall, quit lowkey, then run:
+
+```sh
+brew uninstall --cask bobuk-io/tap/lowkey
+```
+
+Your data is kept. Add `--zap` only if you also want to delete the configuration,
+input history and every site profile with its cookies and sign-ins.
+
+## HAScS
+
+Requires macOS 14 or later, on Apple Silicon or Intel, and a Home Assistant
+instance with a long-lived access token.
+
+```sh
+brew install --cask bobuk-io/tap/hascs
+open /Applications/HAScS.app
+```
+
+If Homebrew asks you to trust the cask, run
+`brew trust --cask bobuk-io/tap/hascs`, then repeat the install command.
+
+The cask downloads the signed and notarized universal archive from
+[HAScS releases](https://github.com/bobuk-io/HAScS/releases), verified with SHA-256.
+HAScS starts in the menu bar; right-click the house icon and choose **Settings**
+to connect Home Assistant. HAScS has no built-in updater. To update, quit HAScS,
+run `brew upgrade --cask bobuk-io/tap/hascs`, then reopen it. The Keychain
+connection and the scene order are kept.
+
+If HAScS is already installed manually, use
+`brew install --cask --adopt bobuk-io/tap/hascs` to adopt an identical copy.
+
+To uninstall, quit HAScS, then run:
+
+```sh
+brew uninstall --cask bobuk-io/tap/hascs
+```
+
+Your data is kept. Add `--zap` only if you also want to delete the scene order
+and a legacy `~/.config/HAScS/.env`. The Keychain item (service
+`io.bobuk.HAScS.credentials.v1`) stays even with `--zap`: remove it in Keychain
+Access, and revoke the token in Home Assistant.
+
 ## Maintenance
 
 Ting's `Scripts/publish.sh` updates `Casks/ting.rb` after publishing a release.
 Retry with `bash Scripts/update_homebrew.sh --publish` from the Ting checkout.
 Splash Finish uses the same commands in its checkout to publish or retry
 `Casks/splash-finish.rb` after a release.
+lowkey and HAScS publish `Casks/lowkey.rb` and `Casks/hascs.rb` with their release
+(`Scripts/publish.sh`); retry with `bash Scripts/release/homebrew.sh --publish` from
+the app's checkout.
 No hosted CI is used.
 
 Cask definitions and this documentation are available under the
