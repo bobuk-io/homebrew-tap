@@ -1,6 +1,7 @@
 # bobuk-io Homebrew tap
 
-Official Homebrew casks for bobuk-io macOS apps.
+Official Homebrew casks for bobuk-io macOS apps, and formulae for the
+command-line tools spruce and lorebook (macOS and Linux).
 
 ## Ting
 
@@ -66,3 +67,34 @@ No hosted CI is used.
 
 Cask definitions and this documentation are available under the
 [0BSD license](LICENSE). Applications retain their own licenses.
+
+## spruce
+
+[spruce](https://github.com/bobuk/spruce-vcs) is a task-per-branch workflow on top of
+git with a journal of every agent step. macOS and Linux, on arm64 or x86_64; it needs
+git 2.38 or later.
+
+```sh
+brew install bobuk-io/tap/spruce
+spruce --version
+```
+
+Installs the `spruce` binary from the
+[release](https://github.com/bobuk/spruce-vcs/releases) archive for your platform,
+verified with SHA-256, with bash, zsh and fish completions.
+Update with `brew upgrade bobuk-io/tap/spruce`.
+
+## lorebook
+
+[lorebook](https://github.com/bobuk/lorebook) keeps a project's memory for coding
+agents: decisions, area specs and lessons in the repository. macOS and Linux, on arm64
+or x86_64.
+
+```sh
+brew install bobuk-io/tap/lorebook
+lb --version
+```
+
+Installs the `lb` binary from the [release](https://github.com/bobuk/lorebook/releases)
+archive for your platform, verified with SHA-256. Update with
+`brew upgrade bobuk-io/tap/lorebook`.
