@@ -1,0 +1,1 @@
+Formulae for spruce 0.7.0 and lorebook 0.1.2: prebuilt release archives for macOS and Linux (arm64, x86_64), spruce with its shell completions; README sections
