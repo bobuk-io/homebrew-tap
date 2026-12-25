@@ -10,23 +10,23 @@ class Lorebook < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bobuk/lorebook/releases/download/v0.1.2/lb-v0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "c52529b271ea89e81f5b491937f0f1297fca055067b498a0803557f6a7f05a3c"
+      url "https://github.com/bobuk/lorebook/releases/download/v0.2.0/lb-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d72821dfa2b4e250c51a7ef2ffbad80a3373fa5d88d08d77169db144692c7d0c"
     end
     on_intel do
-      url "https://github.com/bobuk/lorebook/releases/download/v0.1.2/lb-v0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "4316a5ad9ccd7bf66a1680f171e1da3328f72f4b570c16f0a3b79c710264ece2"
+      url "https://github.com/bobuk/lorebook/releases/download/v0.2.0/lb-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a75681f88a7e0da2920e870ad930d1fceec996e4e37d06bdfa5d7232e7eceff7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bobuk/lorebook/releases/download/v0.1.2/lb-v0.1.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e311a8e03cd886b23b8784d9f50ff9cda879795db54e1cef4aa936595c342252"
+      url "https://github.com/bobuk/lorebook/releases/download/v0.2.0/lb-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dc797d98183a1e162d2d1827dbce672c7c8202639510e836ab8cd45962fb9aac"
     end
     on_intel do
-      url "https://github.com/bobuk/lorebook/releases/download/v0.1.2/lb-v0.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4515986ac86dfd461d4af642d58cc0260cbb3bbfb14e164f0cf288f17682d4ff"
+      url "https://github.com/bobuk/lorebook/releases/download/v0.2.0/lb-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c3d78ca7d8929d8afeebaf58d8fe63e999930f2b0945bbc89fba46d4fce3a7a2"
     end
   end
 
