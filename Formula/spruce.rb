@@ -12,23 +12,23 @@ class Spruce < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.11.0/spruce-v0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "56c799e093ff95c90f23ebaeead4621a594fdedbbd148427349ac4099c844db9"
+      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.12.0/spruce-v0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b1bdec90805c46cc50064e9796af5b60d92a202f96c4567dd9571c4cf171d046"
     end
     on_intel do
-      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.11.0/spruce-v0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e90df3519ac754aa9c927fdc368dc2129ae76d63cd826e87b1229c22acaeb2e0"
+      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.12.0/spruce-v0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4c8bd5054107381487d70d977fed162f9c962b8c4f3a56b404082c8ad3a3acec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.11.0/spruce-v0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "931dbcebab6feabe5ab77d42d703298abba4d25e6895cf4f957d05e4aec642cc"
+      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.12.0/spruce-v0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "19db5a264a1a2bc8f4d73cba4e9cfe29f2457bda7fe89136c9b4d75ef11e24e8"
     end
     on_intel do
-      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.11.0/spruce-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "299a614f1efe1cdb411c3b353eda0770ccfb5bdc109d4e76a62e9d38c8fb128f"
+      url "https://github.com/bobuk/spruce-vcs/releases/download/v0.12.0/spruce-v0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bdde4e14b08ed9e8fdc7f516da932835258474d2fae00ea59d07269df79cfa41"
     end
   end
 
