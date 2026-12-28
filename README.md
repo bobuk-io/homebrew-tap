@@ -5,7 +5,9 @@ command-line tools spruce and lorebook (macOS and Linux).
 
 ## Ting
 
-Requires macOS 14 or later, on Apple Silicon or Intel.
+[Ting](https://bobuk.io/apps/ting/) is a leader-key launcher for apps and links
+([source](https://github.com/bobuk-io/ting)).
+Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel.
 
 ```sh
 brew install --cask bobuk-io/tap/ting
@@ -17,16 +19,15 @@ If Homebrew asks you to trust the cask, run
 
 The cask downloads the signed and notarized universal archive from
 [Ting releases](https://github.com/bobuk-io/ting/releases), verified with SHA-256.
-Ting also supports built-in Sparkle updates. To update with Homebrew instead,
-quit Ting, run `brew upgrade --cask --greedy bobuk-io/tap/ting`, then reopen it.
+A Homebrew copy does not update by itself: choose **Ting › Update Ting via Homebrew…**;
+built-in Sparkle updates are for manually installed copies. You can also quit Ting,
+run `brew upgrade --cask --greedy bobuk-io/tap/ting`, then reopen it.
 
-If Ting is already installed manually, keep using its built-in updates or use
+If Ting is already installed manually, keep using its Sparkle updates or use
 `brew install --cask --adopt bobuk-io/tap/ting` to adopt an identical copy.
 Homebrew will refuse to adopt a different version. Do not use `--force`.
 
-## Uninstall
-
-Turn off Ting's launch-at-login setting and quit it, then run:
+To uninstall, turn off Ting's launch-at-login setting and quit it, then run:
 
 ```sh
 brew uninstall --cask bobuk-io/tap/ting
@@ -37,8 +38,10 @@ bindings, micro-apps, their approvals and remembered values, and usage history.
 
 ## Splash Finish
 
-Requires macOS 14 or later, on Apple Silicon or Intel. Installs the app and the
-`splash-finish` CLI from the signed, notarized universal release.
+[Splash Finish](https://bobuk.io/apps/splash-finish/) is a shared inbox for AI agent
+notifications and questions ([source](https://github.com/bobuk-io/splash-finish)).
+Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel. Installs the app and the
+`splash-finish` CLI.
 
 ```sh
 brew install --cask bobuk-io/tap/splash-finish
@@ -47,7 +50,11 @@ splash-finish install-skills
 ```
 
 If Homebrew asks for trust, run `brew trust --cask bobuk-io/tap/splash-finish`
-and repeat the install. The app offers **Update Splash Finish via Homebrew…**;
+and repeat the install.
+
+The cask downloads the signed and notarized universal archive from
+[Splash Finish releases](https://github.com/bobuk-io/splash-finish/releases), verified
+with SHA-256. The app offers **Update Splash Finish via Homebrew…**;
 Sparkle is disabled for Homebrew copies. You can also quit the app and run
 `brew upgrade --cask --greedy bobuk-io/tap/splash-finish`, then reopen it.
 
@@ -59,7 +66,9 @@ for switching from the standalone installer while keeping your inbox.
 
 ## lowkey
 
-Requires macOS 14 or later, on Apple Silicon or Intel. Installs the app and the
+[lowkey](https://bobuk.io/apps/lowkey/) is a minimal browser that opens saved sites in
+their own profiles ([source](https://github.com/bobuk-io/lowkey)).
+Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel. Installs the app and the
 `lowkeyctl` command.
 
 ```sh
@@ -91,7 +100,9 @@ input history and every site profile with its cookies and sign-ins.
 
 ## HAScS
 
-Requires macOS 14 or later, on Apple Silicon or Intel, and a Home Assistant
+[HAScS](https://bobuk.io/apps/hascs/) is a menu bar remote for Home Assistant scenes
+([source](https://github.com/bobuk-io/HAScS)).
+Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel, and a Home Assistant
 instance with a long-lived access token.
 
 ```sh
@@ -123,16 +134,88 @@ and a legacy `~/.config/HAScS/.env`. The Keychain item (service
 `io.bobuk.HAScS.credentials.v1`) stays even with `--zap`: remove it in Keychain
 Access, and revoke the token in Home Assistant.
 
+## Groundwork
+
+[Groundwork](https://bobuk.io/apps/groundwork/) is a checklist that makes a new Mac ready
+for code ([source](https://github.com/bobuk-io/groundwork)).
+Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel. Installs the app and the
+`groundwork` command.
+
+```sh
+brew install --cask bobuk-io/tap/groundwork
+open /Applications/Groundwork.app
+```
+
+If Homebrew asks you to trust the cask, run
+`brew trust --cask bobuk-io/tap/groundwork`, then repeat the install command.
+
+The cask downloads the signed and notarized universal archive from
+[Groundwork releases](https://github.com/bobuk-io/groundwork/releases), verified with
+SHA-256. Groundwork changes nothing until you press **Run**; `groundwork --check` prints
+the report in the terminal and changes nothing. Keeping folders out of Spotlight needs
+Full Disk Access for Groundwork. To update, quit Groundwork, run
+`brew upgrade --cask bobuk-io/tap/groundwork`, then reopen it.
+
+To uninstall, quit Groundwork, then run:
+
+```sh
+brew uninstall --cask bobuk-io/tap/groundwork
+```
+
+Nothing Groundwork changed on the Mac is undone, and its settings are kept. Add `--zap`
+only if you also want to delete the settings in `~/.config/groundwork`.
+
+## Ahti
+
+[Ahti](https://bobuk.io/apps/ahti/) is a disk cleaner that knows what developers keep:
+caches, toolchains and AI agents' files ([source](https://github.com/bobuk-io/ahti)).
+Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel.
+
+```sh
+brew install --cask bobuk-io/tap/ahti
+open /Applications/Ahti.app
+```
+
+If Homebrew asks you to trust the cask, run
+`brew trust --cask bobuk-io/tap/ahti`, then repeat the install command.
+
+The cask downloads the signed and notarized universal archive from
+[Ahti releases](https://github.com/bobuk-io/ahti/releases), verified with SHA-256.
+To see the whole home folder, Ahti needs **Full Disk Access** in System Settings; without
+it Ahti says how many folders stayed closed. Ahti has no built-in updater. To update,
+quit Ahti, run `brew upgrade --cask bobuk-io/tap/ahti`, then reopen it.
+
+To uninstall, quit Ahti, then run:
+
+```sh
+brew uninstall --cask bobuk-io/tap/ahti
+```
+
+Your settings are kept. Add `--zap` only if you also want to delete them. The Jev key
+(Keychain item `io.bobuk.ahti`) stays even with `--zap`: delete it in Ahti's Settings
+before you uninstall, or in Keychain Access.
+
 ## Maintenance
 
-Ting's `Scripts/publish.sh` updates `Casks/ting.rb` after publishing a release.
-Retry with `bash Scripts/update_homebrew.sh --publish` from the Ting checkout.
-Splash Finish uses the same commands in its checkout to publish or retry
-`Casks/splash-finish.rb` after a release.
-lowkey and HAScS publish `Casks/lowkey.rb` and `Casks/hascs.rb` with their release
-(`Scripts/publish.sh`); retry with `bash Scripts/release/homebrew.sh --publish` from
-the app's checkout.
+Each app's release publishes its cask with `Scripts/publish.sh` after the GitHub release:
+`Casks/ting.rb`, `Casks/splash-finish.rb`, `Casks/lowkey.rb`, `Casks/hascs.rb`,
+`Casks/groundwork.rb` and `Casks/ahti.rb`. Retry only the cask with
+`bash Scripts/release/homebrew.sh --publish` from the app's checkout.
 No hosted CI is used.
+
+`Casks/*.rb` is the list of available apps, and this file must match it. Check it with
+Python 3.9 or later, without extra packages:
+
+```sh
+python3 scripts/check_catalog.py          # offline: this file against Casks/ and Formula/
+python3 scripts/check_catalog.py --live   # also downloads every cask's archive and compares SHA-256
+python3 -m unittest discover -s tests     # tests of the checker
+```
+
+The checker reads the definitions as text and never runs them. It accepts only the cask
+and formula syntax it knows and fails on anything else, so a new stanza needs a change in
+`scripts/check_catalog.py`. A cask with `disable!` or `deprecate!` counts as unavailable:
+remove its section here. `--live` only reads public GitHub data; it installs nothing.
 
 Cask definitions and this documentation are available under the
 [0BSD license](LICENSE). Applications retain their own licenses.
