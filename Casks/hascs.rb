@@ -1,6 +1,6 @@
 cask "hascs" do
-  version "0.3.5"
-  sha256 "cd21af715d2b37a3b85fcfd17930ef6a3d6c9a8fa378abab4cb23a4faa4c901e"
+  version "0.3.6"
+  sha256 "37de14124d5a2ae5920ff577be982d083e5d5a67e14427aacf9e5abbab9c5185"
 
   url "https://github.com/bobuk-io/HAScS/releases/download/v#{version}/HAScS-#{version}-universal.zip"
   name "HAScS"
