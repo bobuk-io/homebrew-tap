@@ -1,6 +1,6 @@
 cask "lowkey" do
-  version "0.1.7"
-  sha256 "95a3052e3c4fc83283289ca165e60a65190ddb54b600862f8d10cc13b492ef5a"
+  version "0.1.8"
+  sha256 "adfa8c298dd5d0e410d339038deb205ec9903c9d9fb588acfbd2a5e3eabe6fd9"
 
   url "https://github.com/bobuk-io/lowkey/releases/download/v#{version}/lowkey-#{version}-universal.zip"
   name "lowkey"
