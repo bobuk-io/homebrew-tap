@@ -1,6 +1,6 @@
 cask "ahti" do
-  version "0.2.1"
-  sha256 "f82f81745de780becd81cbb6e42d97caa867161716639482ba97afe311eee7a9"
+  version "0.2.2"
+  sha256 "3659023ec4db6e7dd9efe672cc4a8e6d7919e2472c68bfcbcb45f26ca964f298"
 
   url "https://github.com/bobuk-io/ahti/releases/download/v#{version}/Ahti-#{version}-universal.zip"
   name "Ahti"
@@ -18,6 +18,7 @@ cask "ahti" do
 
   zap trash: [
     "~/Library/Application Support/Ahti/agent",
+    "~/Library/Application Support/Ahti/history",
     "~/Library/Preferences/io.bobuk.ahti.plist",
     "~/Library/Saved Application State/io.bobuk.ahti.savedState",
   ]
