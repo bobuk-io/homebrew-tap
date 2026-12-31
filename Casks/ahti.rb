@@ -1,6 +1,6 @@
 cask "ahti" do
-  version "0.2.2"
-  sha256 "3659023ec4db6e7dd9efe672cc4a8e6d7919e2472c68bfcbcb45f26ca964f298"
+  version "0.2.3"
+  sha256 "e02430360b17ba797a0cabf516f520875f74f8a2ed38994694b5df33495aa05a"
 
   url "https://github.com/bobuk-io/ahti/releases/download/v#{version}/Ahti-#{version}-universal.zip"
   name "Ahti"
