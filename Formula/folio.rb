@@ -10,12 +10,12 @@ class Folio < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bobuk/folio/releases/download/v0.3.0/folio-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d682644351bedd8f98ca52b01c7b0d4e8eac690b4810527c7788f22b68912f01"
+      url "https://github.com/bobuk/folio/releases/download/v0.4.0/folio-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3fefad446792b992b71be0ced163dc74373f40fe9b627e838b61c78013cea275"
     end
     on_intel do
-      url "https://github.com/bobuk/folio/releases/download/v0.3.0/folio-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "64424eaa87945fa90b9a00279dd4057b70c899444385beb449b6b885d4262734"
+      url "https://github.com/bobuk/folio/releases/download/v0.4.0/folio-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5adebb53588b129e35e7ff4d8364efe12844cc0ab3c7095e816767018cdac0ae"
     end
   end
 
@@ -24,12 +24,12 @@ class Folio < Formula
     depends_on "wayland"
 
     on_arm do
-      url "https://github.com/bobuk/folio/releases/download/v0.3.0/folio-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c3aef13672528ecfdc0332f3bd4c43e6da3b6ee84aa3035895b3ce93ca07820c"
+      url "https://github.com/bobuk/folio/releases/download/v0.4.0/folio-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ea6feca13ce699e80deb088072da4a44f553b56df5c84b481d4dbe3919105f49"
     end
     on_intel do
-      url "https://github.com/bobuk/folio/releases/download/v0.3.0/folio-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "06a2e92ae945d604629175c193dd164657511cea8852cf8fd2884c125ffc4ffe"
+      url "https://github.com/bobuk/folio/releases/download/v0.4.0/folio-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1ec4682ca09618f27c04f5d3d0971aabd1c4f442524c31fe30741988a1e9ec50"
     end
   end
 
